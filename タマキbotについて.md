@@ -2,9 +2,12 @@
 * PRESENCE INTENT: ON
 * SERVER MEMBERS INTENT: ON
 
-### Discord botの権限
+### 必要な権限
 * View Channels
 * Send Messages
+* Manage Messages
+* Attach Files
+* Use External Emojis
 * Add Reactions
 
 
